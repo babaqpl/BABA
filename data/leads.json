@@ -2790,10 +2790,28 @@
       "why": "Cloudflare bot challenge. Plain request: HTTP 403, page title \"Just a moment...\". Headless Chromium (one try): HTTP 403, \"Performing security verification ... This website uses a security service to protect against malicious bots."
     },
     {
+      "state": "GA",
+      "name": "GDOT Qualified Products List index page",
+      "url": "https://www.dot.ga.gov/GDOT/Pages/QPL.aspx",
+      "why": "Cloudflare challenge on the index page (Dec 15, 2026). The list PDFs themselves download by number (qplNN.pdf), so 89 lists were read that way."
+    },
+    {
       "state": "KS",
       "name": "KDOT PQL-24.2 Prequalified Roadway Lighting Systems & Equipment",
       "url": "https://ksdot.gov/home/showpublisheddocument/252/638741910029200000",
       "why": "Akamai edge block. Plain request: HTTP 403 \"Access Denied ... You don't have permission to access\". Headless Chromium (one try): HTTP 403 \"Access Denied\". Stopped; not evaded."
+    },
+    {
+      "state": "MI",
+      "name": "MDOT Buy America - Compliance listing for approved manufacturers, qualified products list and tested stock suppliers",
+      "url": "https://www.michigan.gov/mdot/business/construction/buy-america---compliance-listing",
+      "why": "The listing opens only after clicking \"I accept\" on a Disclaimer of Liability, which was not done. The Materials Source Guide itself was read and prints no flag."
+    },
+    {
+      "state": "NH",
+      "name": "NHDOT Qualified Products List and BABA list by item",
+      "url": "https://www.dot.nh.gov/about-nh-dot/divisions-bureaus-districts/materials-research/qualified-products-list-documents",
+      "why": "Akamai edge block: HTTP 403 \"Access Denied\" to a plain request, a fetch tool and one headless-browser load (Dec 15, 2026). Search results describe an asterisk marking products compliant \"as a Manufactured Product (BABA criteria in effect as of October 1, 2025)\"; that needs to be confirmed on the list itself."
     },
     {
       "state": "NV",
@@ -2803,15 +2821,27 @@
     },
     {
       "state": "NY",
-      "name": "NYSDOT Materials Bureau Approved List",
-      "url": "https://www.dot.ny.gov/divisions/engineering/technical-services/materials-bureau/approved-list",
-      "why": "URL redirects to https://www.dot.ny.gov/main/error - \"You have reached this page in error ... (HTTP ERROR CODE 404: Page Not Found)\" with both a plain request and headless Chromium. No NYSDOT luminaire approved list located."
+      "name": "NYSDOT Materials and Equipment Approved List",
+      "url": "https://dot.ny.gov/divisions/engineering/technical-services/materials/approved/list",
+      "why": "The list moved to this address. The site shows a Cloudflare challenge to plain requests and a block page to a headless browser (Dec 15, 2026); it was read only through a fetch tool, and the per-category approved-list pages were not opened."
+    },
+    {
+      "state": "PR",
+      "name": "Puerto Rico Highway and Transportation Authority - specifications and any product list",
+      "url": "https://act.dtop.pr.gov/manual-de-especificaciones-estandares",
+      "why": "Certificate errors to plain requests and HTTP 502 to a headless browser (Dec 15, 2026); pages were read only as converted text. No approved or qualified products list was found."
+    },
+    {
+      "state": "TX",
+      "name": "TxDOT Form 2812 (Buy America Certification) and Special Provision 006-009 on ftp.txdot.gov",
+      "url": "https://ftp.txdot.gov/pub/txdot/cst/2812-buy-america-certification-form.pdf",
+      "why": "Certificate error to plain requests and HTTP 502 to a headless browser (Dec 15, 2026). The Material Producer Lists and the Buy America pages on txdot.gov were read normally."
     },
     {
       "state": "UT",
       "name": "UDOT Authorized Products List (APL)",
       "url": "https://app.udot.utah.gov/prod/mat/f?p=244:1",
-      "why": "App is gated behind a disclaimer acceptance checkbox; skipped per instructions (no disclaimers accepted, no log-in)."
+      "why": "The list application sits behind a disclaimer checkbox, which was not accepted, so it was not opened. UDOT's public Domestic Materials documents were read instead (Dec 15, 2026)."
     },
     {
       "state": "—",
@@ -2839,12 +2869,6 @@
     },
     {
       "state": "—",
-      "name": "NJDOT ITS Qualified Products - Fiber Optic Cable / Patch Panel material references",
-      "url": "https://dot.nj.gov/transportation/eng/elec/ITS/itsenglishjuly2001/pdf/foc.pdf",
-      "why": "HTTP 403 (Imperva) on the PDFs; index page readable and shows these are material-spec references, not product lists."
-    },
-    {
-      "state": "—",
       "name": "Arizona DOT Approved Products List (May 2025)",
       "url": "https://azdot.gov/sites/default/files/2025-05/APLapproved-productList5-30-2025.pdf",
       "why": "HTTP 403."
@@ -2854,6 +2878,12 @@
       "name": "Corning eCatalog spec-sheet PDFs for several OM1 parts",
       "url": "https://ecatalog.corning.com/optical-communications/US/en/generate-product-specsheet/012KU4-T4730D20.pdf",
       "why": "Repeated HTTP 500 'Server Error Page' for 012KU4-T4730D20, 012KUC-T4130D20, 050502K5120003M, 95-000-51 spec-sheet PDFs; the corresponding HTML product pages were read instead."
+    },
+    {
+      "state": "—",
+      "name": "FHWA Buy America pages, including the waiver list and the Jan 5, 2026 questions and answers",
+      "url": "https://www.fhwa.dot.gov/construction/contracts/waivers.cfm",
+      "why": "www.fhwa.dot.gov and transportation.gov could not be reached from the research environment (Dec 15, 2026). FHWA texts were read from the Federal Register, eCFR and govinfo; the waiver web list itself and 53 of its 182 notice numbers were not checked."
     }
   ],
   "conduit": [
