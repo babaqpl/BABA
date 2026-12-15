@@ -426,14 +426,37 @@
   {
     "state": "IA",
     "agency": "Iowa Department of Transportation",
-    "list_name": "MAPLE (Materials Approved Products Listing Enterprise); no roadway luminaire approved list found",
+    "list_name": "MAPLE (Materials Approved Product List Enterprise)",
     "url": "https://maple.iowadot.gov",
+    "lists": [
+      {
+        "name": "MAPLE (Materials Approved Product List Enterprise)",
+        "url": "https://maple.iowadot.gov/Search.aspx"
+      },
+      {
+        "name": "Materials IM 107 Build America, Buy America",
+        "url": "https://ia.iowadot.gov/erl/current/IM/content/107.htm"
+      }
+    ],
+    "edition": "Live database",
+    "flag_type": "list-level",
+    "flag_name": "IM 485.10 condition for rigid steel conduit: approval needs \"Confirmation of compliance to IM 107\"",
+    "flag_legend": "MAPLE's own notice says approved products \"meet department specifications but not necessarily IM 107 Build America, Buy America requirements\".",
+    "flag_rule": "IM 107 (FHWA Buy America and BABA), as a condition of approval for rigid steel conduit only",
+    "phase2_explicit": false,
+    "categories_flagged": "Rigid galvanized steel conduit (IM 485.10)",
+    "flag_counts": "No product is flagged; result grids have no Buy America column",
+    "luminaires": "No permanent roadway or high mast luminaire list; 4 temporary LED luminaires only.",
+    "fiber": "No fiber optic cable category.",
+    "conduit": "Rigid galvanized steel conduit (IM 485.10): 4 brands, approval conditioned on confirmation of compliance to IM 107. No HDPE conduit category.",
     "luminaire_category": "IM 488.06 temporary LED floodlights only; permanent roadway/tower luminaires specified per project plans",
+    "certification": "Specification 1107.06.B and Materials IM 107: the Appendix B certificate for iron and steel, and Appendix A, the Domestic Materials Self-Certification Form, for construction materials and manufactured products.",
     "baba_flag": "no",
-    "baba_notes": "BABA handled per project: Iowa DOT IM 107 'Domestic Materials Self-Certification Form' (https://ia.iowadot.gov/erl/current/IM/content/107aa.pdf, fetched) certifies compliance with 23 CFR 635.410 and 2 CFR 184 per article/project. No luminaire list carrying a BABA flag. 0 entries.",
-    "buy_america_guidance_url": "",
-    "confidence": "medium",
-    "last_reviewed": "2026-11-09"
+    "baba_notes": "Iowa keys the 55 percent requirement to projects let on or after October 1, 2026. Submitted forms are kept in the AASHTO industry document repository.",
+    "buy_america_guidance_url": "https://ia.iowadot.gov/erl/current/IM/content/107.htm",
+    "access": "read",
+    "confidence": "high",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "ID",
@@ -469,26 +492,80 @@
   {
     "state": "IL",
     "agency": "Illinois Department of Transportation",
-    "list_name": "none found",
-    "url": "",
-    "luminaire_category": "",
-    "baba_flag": "unclear",
-    "baba_notes": "No IDOT approved/qualified luminaire list found (IDOT QPL pages cover other materials; luminaires bought per contract/standard spec). BABA handled at project level via contract provisions. 0 entries.",
-    "buy_america_guidance_url": "",
-    "confidence": "low",
-    "last_reviewed": "2026-11-09"
+    "list_name": "Qualified Product List index (Materials Marketplace)",
+    "url": "https://idot.illinois.gov/doing-business/materials-marketplace.html",
+    "lists": [
+      {
+        "name": "Qualified Product List index (Materials Marketplace)",
+        "url": "https://idot.illinois.gov/doing-business/materials-marketplace.html"
+      },
+      {
+        "name": "Material Classifications for BABA and Buy America (Feb 24, 2026)",
+        "url": "https://idot.illinois.gov/content/dam/soi/en/web/idot/documents/doing-business/specialty-lists/materials/materials---physical-research/metals/BABA%20Materials%20updated%202026-02-24.pdf"
+      }
+    ],
+    "edition": "Index updated December 11, 2026",
+    "flag_type": "list-level",
+    "flag_name": "\"Domestic Steel Act Applies\" note on 9 of 52 lists",
+    "flag_legend": "\"All iron and steel products, which are to be incorporated into state projects shall be domestically manufactured or produced and fabricated.\"",
+    "flag_rule": "Illinois state law (Domestic Steel Act), not the federal rule",
+    "phase2_explicit": false,
+    "categories_flagged": "Cable barrier, guardrail, reflectors and markers, welded wire reinforcement, rebar splicers, epoxy coating plants",
+    "flag_counts": "No list prints Buy America or BABA",
+    "luminaires": "No luminaire list; the classification sheet marks light components as a manufactured material.",
+    "fiber": "No fiber optic list; the classification sheet puts fiber optic cable under BABA manufactured material.",
+    "conduit": "No conduit list; plastic and aluminum conduit is classed BABA construction material and steel conduit falls under the Domestic Steel Act.",
+    "luminaire_category": "none (no luminaire list found)",
+    "certification": "Standard Specifications 106.01: domestic iron and steel with a producer or fabricator certification. A classification sheet covers BABA for contracts let after 1/1/26.",
+    "baba_flag": "no",
+    "baba_notes": "The contract special provision and any certification form for manufactured products and construction materials were not found. Illinois classes fiber optic cable as a manufactured material, where the federal rule treats it as a construction material.",
+    "buy_america_guidance_url": "https://idot.illinois.gov/doing-business/materials-marketplace/metals-and-miscellaneous.html",
+    "access": "partly read",
+    "confidence": "medium",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "IN",
     "agency": "Indiana Department of Transportation",
-    "list_name": "Approved List - Luminaires (Spec 807.13 & 920.01(d); SM codes 913M11190/11210/11220), maintained under ITM 957",
-    "url": "https://secure.iot.in.gov/indot/doing-business-with-indot/files/apl63.pdf",
+    "list_name": "Qualified Products Lists & Qualified Source Lists",
+    "url": "https://www.in.gov/indot/doing-business-with-indot/contractorsconstruction/division-of-materials-and-tests/qualified-products-lists_qualified-sources-lists",
+    "lists": [
+      {
+        "name": "Qualified Products Lists & Qualified Source Lists",
+        "url": "https://www.in.gov/indot/doing-business-with-indot/contractorsconstruction/division-of-materials-and-tests/qualified-products-lists_qualified-sources-lists"
+      },
+      {
+        "name": "List 42 Traffic Signal and ITS Devices (11/19/2026)",
+        "url": "https://www.in.gov/indot/files/List%2042+Traffic%20Signal%20and%20ITS%20Devices+11-19-26.xlsx"
+      },
+      {
+        "name": "List 63 Luminaires (11/17/26)",
+        "url": "https://www.in.gov/indot/files/List+63+Luminaires+11-17-26.xlsx"
+      },
+      {
+        "name": "Directive 109 Materials Classification for BABA",
+        "url": "https://www.in.gov/dA/04f40a89d3/Indiana-Materials-BABA-Classification_4.8.26.xlsx?language_id=1"
+      }
+    ],
+    "edition": "Each list dated separately; List 42 dated 11/19/2026",
+    "flag_type": "per-product",
+    "flag_name": "Build America/Buy America (BABA) Compliant (YR), on List 42 only",
+    "flag_legend": "No legend is printed; the value is a year (2026 or 2025) or a dash.",
+    "flag_rule": "BABA; the year is not explained on the list",
+    "phase2_explicit": false,
+    "categories_flagged": "Traffic signal and ITS devices: controllers, cabinets, detectors, LED signal modules, cameras, message signs, networking equipment",
+    "flag_counts": "102 of 152 rows show 2026, 2 show 2025 and 40 a dash",
+    "luminaires": "List 63 Luminaires (62 rows) has no Buy America column; five Leotek rows have product names ending \"-BABA\". None of the 20 high mast rows carries Buy America wording.",
+    "fiber": "No fiber optic cable list.",
+    "conduit": "No conduit list; Directive 109 classes HDPE conduit as a construction material and steel conduit as an iron or steel product.",
     "luminaire_category": "High Mast (100 ft and 60-95 ft, symmetric/asymmetric), High Lumen Type II/III, Enhanced High Lumen, Low Lumen Type II/III, Underpass",
-    "baba_flag": "no",
-    "baba_notes": "Fetched the 5-page list: columns Source Code / Manufacturer / Product Name / Approval Number / Comments - no Buy America/BABA wording. Voltages are MVOLT/U/UNIV/UNV/120 - no 480V entry. Cooper 'Celesteon CST CA8 480 740 U ...' : '480' is the drive/lumen package, voltage code U. INDOT Design Memo 26-10 'Highway Lighting Updates' (2026) fetched - no Buy America content. qualified-traffic-products page now 404.",
-    "buy_america_guidance_url": "",
+    "certification": "Recurring Special Provision 106-C-277: a Build America, Buy America Certification for each product or source before it is incorporated, on forms BA 1 (steel and iron), BABA 2 (construction materials) and BABA 3 (manufactured products), or the AASHTO self-certification form.",
+    "baba_flag": "yes",
+    "baba_notes": "Form BABA 3 has a 2025 version for lettings from Oct 1, 2025 through Sept 30, 2026 and a 2026 version for lettings on or after Oct 1, 2026, which suggests what the year in the column means, but the list does not say. Indiana keys the phases to the letting date.",
+    "buy_america_guidance_url": "https://www.in.gov/indot/doing-business-with-indot/contractorsconstruction/division-of-materials-and-tests",
+    "access": "read",
     "confidence": "high",
-    "last_reviewed": "2026-11-09"
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "KS",
@@ -707,38 +784,119 @@
   {
     "state": "MI",
     "agency": "Michigan Department of Transportation",
-    "list_name": "Materials Source Guide (MSG) - QPL / General Certification (luminaires, spec 918.09)",
+    "list_name": "Materials Source Guide (January 2027)",
     "url": "https://www.michigan.gov/mdot/business/construction/materials-source-guide",
+    "lists": [
+      {
+        "name": "Materials Source Guide (January 2027)",
+        "url": "https://www.michigan.gov/mdot/business/construction/materials-source-guide"
+      },
+      {
+        "name": "Buy America - Compliance listing",
+        "url": "https://www.michigan.gov/mdot/business/construction/buy-america---compliance-listing"
+      }
+    ],
+    "edition": "January 2027",
+    "flag_type": "separate-list",
+    "flag_name": "\"Buy America - Compliance listing for approved manufacturers, qualified products list and tested stock suppliers\"",
+    "flag_legend": "A separate listing behind a disclaimer page; its contents were not read.",
+    "flag_rule": "Not established",
+    "phase2_explicit": false,
+    "categories_flagged": "Not read",
+    "flag_counts": "Not counted",
+    "luminaires": "No product list; luminaires (918.09) are accepted by general certification.",
+    "fiber": "No fiber optic cable entry.",
+    "conduit": "No product list; rigid galvanized steel, PVC and polyethylene conduit (918.01) are accepted by general certification with sampling.",
     "luminaire_category": "Luminaires 918.09 - historically acceptance by General Certification, not a QPL",
-    "baba_flag": "unclear",
-    "baba_notes": "michigan.gov returned 403 (bot/edge block) to curl; not evaded. Searches found no MDOT luminaire list or luminaire-specific BABA flag; only MDOT Form 3162A general federal Buy America clause (bids require Buy America certification). Treat as project-level certification. Update 2026-11-14: readable in a browser. The August 2026 Materials Source Guide accepts luminaires (918.09) by general certification; no model list and no Buy America flag.",
-    "buy_america_guidance_url": "",
-    "confidence": "low",
-    "last_reviewed": "2026-11-14"
+    "certification": "Special Provision for Domestic Materials 20SP-105C: certification letters on company letterhead for iron and steel, manufactured products and construction materials. MDOT's construction wiki says the AASHTO self-certification form is not required for Michigan projects.",
+    "baba_flag": "yes",
+    "baba_notes": "The compliance listing requires accepting a Disclaimer of Liability, which was not done, so a person needs to open it. The Materials Source Guide itself prints no flag. Newer provisions 26SP-105C and 26SP-105D were referenced but not found.",
+    "buy_america_guidance_url": "https://mdotwiki.state.mi.us/construction/index.php/105.10_Domestic_Materials",
+    "access": "partly read",
+    "confidence": "medium",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "MN",
     "agency": "Minnesota Department of Transportation",
-    "list_name": "Approved/Qualified Products - Roadway Lighting - Luminaires (LED Roadway 40/49 ft, Underpass, High Mast, 5 Lane, Rest Area)",
+    "list_name": "Approved/Qualified Products (APL/QPL)",
     "url": "https://www.dot.state.mn.us/products/roadwaylighting/luminaires.html",
+    "lists": [
+      {
+        "name": "Approved/Qualified Products (APL/QPL)",
+        "url": "https://www.dot.state.mn.us/products/index.html"
+      },
+      {
+        "name": "Lighting products - Luminaires",
+        "url": "https://www.dot.state.mn.us/products/roadwaylighting/luminaires.html"
+      },
+      {
+        "name": "Fiber optic cables",
+        "url": "https://www.dot.state.mn.us/products/trafficmgtsystems/fiberopticcables.html"
+      },
+      {
+        "name": "Reduced friction HDPE conduit",
+        "url": "https://www.dot.state.mn.us/products/signals/reducedfrictionHDPEconduit.html"
+      }
+    ],
+    "edition": "No edition date; newest luminaire approval 10/19/26",
+    "flag_type": "none",
+    "flag_name": "",
+    "flag_legend": "",
+    "flag_rule": "",
+    "phase2_explicit": false,
+    "categories_flagged": "",
+    "flag_counts": "No column, code or legend on any of the 266 pages read",
+    "luminaires": "The LED roadway page lists 7 rows with BAA or BAA/BABA inside the catalog number (Leotek, American Electric Lighting), with no column, legend or phase. Every table is headed for 120 through 277 volts.",
+    "fiber": "80 fiber cable part-number rows with no Buy America wording, including two multimode micro cable rows (TF6-OM1-PU).",
+    "conduit": "One reduced-friction HDPE row (Dura-Line Silicore ULF) and PVC-coated rigid metal conduit rows; no Buy America wording.",
     "luminaire_category": "LED Roadway (ledroadway.html), LED High Mast (ledhighmast2.html), LED Underpass (ledunderpass.html), 5 Lane (led5lane.html), Rest Area (ledrestarea.html)",
-    "baba_flag": "yes",
-    "baba_notes": "No BABA column, but separate catalog-suffix rows are listed for BABA/BAA variants on the roadway page: e.g. 'KC2-72A-MV-40K7-T2R-GY-P4-SC-SP2-WL-4B-BAA/BABA' (Leotek, approved 10/19/26), 'KC2-72A-MV-40K7-T2R-GY-P11-SC-SP2-WL-4B-BAA/BABA', 'ACL P124 MVOLT ZT R4 4B 4K GY 20K P7 NBR NL SH BAA' and 'ACM P609 MVOLT ... BAA' (American Electric, 4/20/26), 'ATB2-P402/P403-MVOLT-R2-NL-P7-SH-BAA' (9/23/24). No phase stated. EVERY MnDOT luminaire table is headed 'Operating voltage range of 120 through 277 volts AC' (roadway, high mast, underpass, 5-lane, rest area), so there are ZERO 480V-capable entries; nothing qualifies for the 480V index. All CCTs listed are 4000K (740/40K7/4K). Update 2026-11-14: 7 roadway rows carry a BAA or BAA/BABA catalog suffix, all under the 120-277V heading; no Buy America column. Rows are on leads.html.",
-    "buy_america_guidance_url": "",
+    "certification": "Special provision (1601) Source of Supply and Quality, revised 09/25/26: the prime contractor submits a signed Certificate of Compliance for Construction Materials, Iron or Steel, and Manufactured Products with supporting documents before incorporation.",
+    "baba_flag": "no",
+    "baba_notes": "\"The burden of proof to meet the domestic materials requirements rest with the Contractor.\" A catalog suffix is the maker's option code, not a MnDOT finding. The luminaire rows are on leads.html.",
+    "buy_america_guidance_url": "https://www.dot.state.mn.us/pre-letting/prov/index.html",
+    "access": "read",
     "confidence": "high",
-    "last_reviewed": "2026-11-14"
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "MO",
     "agency": "Missouri Department of Transportation",
-    "list_name": "Traffic Operations Approved Products List (APL) - Traffic Signals, Highway Lighting, and Highway Signing Equipment",
+    "list_name": "Traffic Operations Approved Products List (June 2026)",
     "url": "https://www.modot.org/media/39242",
+    "lists": [
+      {
+        "name": "Traffic Operations Approved Products List (June 2026)",
+        "url": "https://www.modot.org/media/39242"
+      },
+      {
+        "name": "Materials Qualified Lists",
+        "url": "https://www.modot.org/materials-qualified-lists"
+      },
+      {
+        "name": "Pre-Acceptance Lists",
+        "url": "https://www.modot.org/pal-content"
+      }
+    ],
+    "edition": "June 2026",
+    "flag_type": "list-level",
+    "flag_name": "Qualified List FS-1040 Table 11 statement for audited guardrail fabricators; the Traffic list prints a not-verified notice",
+    "flag_legend": "Listed AASHTO-audited guardrail suppliers need not submit individual Buy America certificates.",
+    "flag_rule": "Iron and steel, for audited guardrail fabricators only",
+    "phase2_explicit": false,
+    "categories_flagged": "Guardrail fabricators (FS-1040 Table 11)",
+    "flag_counts": "No product is flagged",
+    "luminaires": "June 2026 Traffic list: no Buy America column; 11 catalog-number variants carry a BAA suffix or BABA prefix. High mast is listed by series only.",
+    "fiber": "No fiber optic cable category.",
+    "conduit": "No conduit category.",
     "luminaire_category": "II. Highway Lighting - LED Luminaires: Bracket Arm Mount (120/277V) LED-A/B/C; Bracket Arm Mount (480V) LED-A/B/C; High Mast (series only: Cooper CST, Holophane HMLED4, Lumec HighFocus, Metrolux VA); Underpass wallpacks (series only)",
+    "certification": "Sec 106.9 as replaced by JSP1801: step certification or a Certificate of Materials Origin for steel and iron, a domestic certification on request for construction materials, and the Oct 1, 2025 and Oct 1, 2026 obligation dates for manufactured products.",
     "baba_flag": "no",
-    "baba_notes": "Verbatim general disclaimer (Section I): 'The models shown on the APL have not been verified to meet Build America Buy America (BABA) requirements.' Despite that, the list carries BAA/BABA catalog variants: Cooper 'BABA-ARCH2/ARCH3-...-730-U-...-MoDOT' and AEL '...-BAA' rows. In the 480V section only AEL ATB0-P203-480-R3-3K-NL-NR-BAA and ...-P7-SH-BAA* carry a BAA suffix (all 480V entries are 3000K). BABA must be certified per project.",
-    "buy_america_guidance_url": "",
+    "baba_notes": "\"The models shown on the APL have not been verified to meet Build America Buy America (BABA) requirements.\" MoDOT reviews at least three BABA materials per project and prefers the AASHTO form. The luminaire rows are on leads.html.",
+    "buy_america_guidance_url": "https://epg.modot.org/index.php?title=106.9_Buy_America_Requirement",
+    "access": "read",
     "confidence": "high",
-    "last_reviewed": "2026-11-09"
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "MS",
@@ -1089,14 +1247,45 @@
   {
     "state": "OH",
     "agency": "Ohio Department of Transportation",
-    "list_name": "Office of Materials Management Qualified Products List (QPL)",
-    "url": "https://www.dot.state.oh.us/Divisions/ConstructionMgt/Materials/Pages/QPL.aspx",
-    "luminaire_category": "none - 'Electrical and Lighting and Traffic Signal Materials' classification (22 items) covers cable, ground rods, signal heads, disconnects, conduit, etc.; no luminaire item",
-    "baba_flag": "no",
-    "baba_notes": "No luminaire QPL item and no BABA flags found. Luminaires appear to be specified per project/proposal (a 2024 CUY-90 design memo references 'ODOT QPL photometrics' but that file 404s).",
-    "buy_america_guidance_url": "",
-    "confidence": "medium",
-    "last_reviewed": "2026-11-09"
+    "list_name": "Approved Products List (with Solid State Luminaires)",
+    "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/approved-materials-list",
+    "lists": [
+      {
+        "name": "Approved Products List (with Solid State Luminaires)",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/approved-materials-list"
+      },
+      {
+        "name": "Traffic Authorized Products (TAP) List",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/tap-list"
+      },
+      {
+        "name": "Qualified Products List (AWP report)",
+        "url": "https://odotextrpt.dot.state.oh.us/ViewReport.aspx?reportPath=%2fprd%2fcmsportal%2fpublic%2fcon+qualified+products+list"
+      },
+      {
+        "name": "BABA Materials List (classification)",
+        "url": "https://dam.assets.ohio.gov/raw/upload/transportation.ohio.gov/materials/approved/baba/BABA-ODOT-Material.xlsx"
+      }
+    ],
+    "edition": "Each table dated separately; LED luminaires modified 2026-12-11",
+    "flag_type": "per-product",
+    "flag_name": "BABA Final Assembly and BABA 55% (LED luminaires, MMUs, splice trays); BABA Compliant: Yes / No (52 traffic tables)",
+    "flag_legend": "No legend is printed with the tables. Proposal Note 133 defines the \"final assembly requirement\" and the \"55 percent requirement\".",
+    "flag_rule": "FHWA manufactured products, with the 55% test as its own column on the luminaire table; plain BABA Compliant elsewhere",
+    "phase2_explicit": true,
+    "categories_flagged": "LED luminaires, signal and ITS equipment (controllers, cabinets, CCTV, detection, message signs, LED lamps), fiber optic cable, conduit raceway and micro-duct, geotextiles",
+    "flag_counts": "LED luminaires: 36 of 51 families read Y in both columns. BABA Compliant across 53 tables: 189 Yes, 70 No",
+    "luminaires": "Solid State Luminaires (LED): 51 family rows, 36 Y for both final assembly and 55%. High mast: Holophane HMLED-4 and Lumec Hi Focus Y/Y; Current Evolve HM, Cooper Celesteon and Trastar JXM-ST Y/N.",
+    "fiber": "TAP 904.01 Fiber Optic Cable: three Corning ALTOS part families marked Yes and a Belden single-mode row No; no 62.5 µm multimode row. Air-blown fiber: 9 rows, all Yes.",
+    "conduit": "TAP 909.14.C.2 Conduit Raceway: Dura-line 2-inch orange SDR 11 HDPE marked Yes. QPL 725.04 rigid metal conduit has no row flag but needs a notarized domestic steel statement to be listed.",
+    "luminaire_category": "Solid State Luminaires (LED) approved list: conventional, high mast and other families",
+    "certification": "Proposal Note 133 (07/18/2025) replaces C&MS 106.09 on federally funded projects: the contractor furnishes certification of the domestic origin of all products before they are incorporated. De minimis exceptions are requested on the BABA Exception Form.",
+    "baba_flag": "yes",
+    "baba_notes": "Rows are product families, not order codes. The tables carry no legend, and no ODOT manufacturer certification form or repository was found, so the basis of each Y is not stated. Ohio marks Lumec Hi Focus Y/Y while Alabama marks HighFocus N1. The pages did not render in a headless browser, so values come from the data files the pages load.",
+    "buy_america_guidance_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/baba",
+    "access": "read",
+    "confidence": "high",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "OK",
@@ -1544,14 +1733,37 @@
   {
     "state": "WI",
     "agency": "Wisconsin Department of Transportation",
-    "list_name": "Electrical Qualified Products List (QPL) - Section 659: Lighting",
+    "list_name": "Approved products lists",
     "url": "https://wisconsindot.gov/Documents/doing-bus/eng-consultants/cnslt-rsrces/tools/appr-prod/ap-current/electrical-qpl.pdf",
+    "lists": [
+      {
+        "name": "Approved products lists",
+        "url": "https://wisconsindot.gov/pages/doing-bus/eng-consultants/cnslt-rsrces/tools/appr-prod/default.aspx"
+      },
+      {
+        "name": "Electrical Qualified Products List (Rev. 9/1/26)",
+        "url": "https://wisconsindot.gov/Documents/doing-bus/eng-consultants/cnslt-rsrces/tools/appr-prod/ap-current/electrical-qpl.pdf"
+      }
+    ],
+    "edition": "Page modified December 9, 2026; Electrical QPL Rev. 9/1/26",
+    "flag_type": "list-level",
+    "flag_name": "\"NOTICE REGARDING DOMESTIC MATERIALS PREFERENCE REQUIREMENTS\" in the requirements text of 14 of 62 lists",
+    "flag_legend": "\"Compliance with the Domestic Materials Preference Provision in WisDOT's Construction and Materials Manual (CMM) 228.5 is required.\"",
+    "flag_rule": "Domestic Materials Preference provision in general, as a requirement",
+    "phase2_explicit": false,
+    "categories_flagged": "Pipe, castings, dowel bars, pile points, precast and prestressed concrete, steel truss bridges, beam guard and others; not the Electrical QPL",
+    "flag_counts": "No product is flagged",
+    "luminaires": "The Electrical QPL lists utility, underdeck, high mast and walkway LED luminaires by catalog number with no Buy America column or wording.",
+    "fiber": "No fiber optic cable product list.",
+    "conduit": "Section 652 lists conduit by type only, with no manufacturers, sizes or Buy America wording.",
     "luminaire_category": "659.1115-659.1130 Luminaires Utility LED A-D; 659.1205-1215 Underdeck LED A-C; 659.0400 Luminaire High Mast Lighting; 659.0700 Walkway",
+    "certification": "CMM 228.5 (October 2026): documentation or certification for iron and steel, construction materials and manufactured products, and a contractor certification at project completion on form DT4567.",
     "baba_flag": "no",
-    "baba_notes": "Fetched full PDF: no Buy America/BABA wording or flag anywhere. Entries are 120-277V/universal style (MVOLT, -U-, UNIV/UNV, MV) with 4000K; none specify 480V (Cooper 'CST-CA8-480-740-U' - the '480' is the CST lumen/drive package, voltage code U = 120-277). The previously noted tools/prods/buyamerica.pdf now returns 404. Approved-products landing page: https://wisconsindot.gov/pages/doing-bus/eng-consultants/cnslt-rsrces/tools/appr-prod/default.aspx",
+    "baba_notes": "\"The presence of a product on an existing list does not constitute compliance with Domestic Materials Preference requirements.\" WisDOT keys the phases to let dates: final assembly from Oct 1, 2025 and the 55 percent requirement from Oct 1, 2026.",
     "buy_america_guidance_url": "https://wisconsindot.gov/rdwy/cmm/cm-02-28.pdf",
+    "access": "read",
     "confidence": "high",
-    "last_reviewed": "2026-11-09"
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "WV",

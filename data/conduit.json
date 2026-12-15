@@ -13,8 +13,8 @@
       "state": "FL",
       "name": "FDOT Approved Product List – Spec 630 Conduit",
       "url": "https://path.fdot.gov/Specifications?specificationRange=600&IsDevSpec=False",
-      "edition": "read November 15, 2026",
-      "note": "Each record prints \"BABA Eligible\" and FDOT's classification (construction material, iron/steel, manufactured product). FDOT: \"Product eligibility (BABA compliance) will be documented through the APL.\" HDPE listings print a size range, not order codes. FDOT's rigid steel conduit listings are limited to named projects or to lettings through Dec 31, 2025; they are on the leads page."
+      "edition": "read December 15, 2026",
+      "note": "Each record prints \"BABA Eligible\" and FDOT's classification (construction material, iron/steel, manufactured product). FDOT: \"Product eligibility (BABA compliance) will be documented through the APL.\" HDPE listings print a size range, not order codes. One rigid steel conduit record (630-005-002) now carries no limitation and is shown here; the other two are approved for named projects only and are on the leads page."
     },
     {
       "state": "NC",
@@ -29,6 +29,13 @@
       "url": "https://www.dot.state.oh.us/Divisions/ConstructionMgt/Materials/QPL%20Descriptions/725.04.PDF",
       "edition": "report run November 15, 2026",
       "note": "No flag on the rows; listing requires \"A notarized statement stating the steel is domestic and meets the Department's requirements for domestic steel\". The polyethylene conduit list (725.052) has no such condition."
+    },
+    {
+      "state": "OH",
+      "name": "Ohio DOT Traffic Authorized Products (TAP) List – Conduit Raceway (909.14.C.2)",
+      "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/conduit-raceways",
+      "edition": "table last modified October 16, 2026",
+      "note": "Prints \"BABA Compliant\" Yes or No on each row, with no legend. One row: Dura-line 2-inch orange SDR 11 HDPE."
     },
     {
       "state": "IA",
@@ -293,6 +300,28 @@
       ]
     },
     {
+      "section": "rmc",
+      "manufacturer": "Atkore",
+      "order_code": "APL 630-005-002 · Galvanized Rigid Conduit · Includes GRC Conduit, Couplings, and Elbows meeting UL 6",
+      "type": "Galvanized steel RMC",
+      "size": "not printed",
+      "location": "not printed",
+      "state": "FL",
+      "list_short": "FDOT APL 630-005-002",
+      "list_name": "FDOT Approved Product List (APL) - Spec 630 Conduit - product type 630-005 Rigid Galvanized Metal (Steel) Conduit",
+      "list_url": "https://path.fdot.gov/Products/Index/10330?approvalId=10316",
+      "status": "BABA Eligible",
+      "status_tone": "ok",
+      "status_means": "FDOT: \"Product eligibility (BABA compliance) will be documented through the APL.\"",
+      "edition": "read Dec 15, 2026",
+      "rule": "steel",
+      "notes": [
+        "FDOT classification: Iron/Steel Product - COTS.",
+        "In November this record was limited to lettings on or before December 31, 2025; on Dec 15, 2026 it shows no limitation.",
+        "FDOT prints no sizes. FDOT's other two rigid steel conduit records are approved for named projects only and are on the leads page."
+      ]
+    },
+    {
       "section": "hdpe",
       "manufacturer": "Atkore",
       "order_code": "APL 630-009-007 · Atkore-Heritage Plastics, Allied Tube & Conduit, United Poly Systems, SDR 11 and 13.5 · Model: SDR 11 and SDR 13.5 · Approved for SDR 11 and SDR 13.5, ½ to 16”.",
@@ -522,6 +551,27 @@
       "notes": [
         "NCDOT does not define the \"Meets BABA\" column.",
         "The same maker is marked Yes for 1 in. through 6 in."
+      ]
+    },
+    {
+      "section": "hdpe",
+      "manufacturer": "Dura-line",
+      "order_code": "2\" Orange SDR 11 Smooth Out/Ribbed In with Sillicore ULF, 10015898 (4000' reel)",
+      "type": "HDPE, SDR 11, orange, smooth out / ribbed in",
+      "size": "2 in.",
+      "location": "not printed",
+      "state": "OH",
+      "list_short": "ODOT TAP 909.14.C.2",
+      "list_name": "ODOT Traffic Authorized Products (TAP) List – Conduit Raceway (909.14.C.2)",
+      "list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/conduit-raceways",
+      "status": "BABA Compliant: Yes",
+      "status_tone": "ok",
+      "status_means": "ODOT prints \"BABA Compliant: Yes\" on the row. The table has no legend; Proposal Note 133 sets ODOT's domestic product requirements.",
+      "edition": "table modified Oct 16, 2026",
+      "rule": "hdpe",
+      "notes": [
+        "ODOT prints the product as \"HDPE Conduit Smooth Out/Ribbed In\".",
+        "The only row on this ODOT table. ODOT's polyethylene conduit QPL (725.052) lists 6 sources with no flag."
       ]
     },
     {
