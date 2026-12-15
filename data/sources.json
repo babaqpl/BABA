@@ -86,26 +86,76 @@
   {
     "state": "DC",
     "agency": "District Department of Transportation",
-    "list_name": "not found (no published approved luminaire list)",
-    "url": "",
-    "luminaire_category": "unclear",
-    "baba_flag": "unclear",
-    "baba_notes": "Only older DDOT streetlight guideline/P3 documents surfaced; no approved-fixture list with BABA flags.",
-    "buy_america_guidance_url": "",
-    "confidence": "low",
-    "last_reviewed": "2026-11-09"
+    "list_name": "DDOT Pre-approved Product List",
+    "url": "https://app.box.com/s/9ehju54s6u8qatue4ioydpu2n1anebvk",
+    "lists": [
+      {
+        "name": "DDOT Pre-approved Product List",
+        "url": "https://app.box.com/s/9ehju54s6u8qatue4ioydpu2n1anebvk"
+      },
+      {
+        "name": "Pay Items with Made In America Categories",
+        "url": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/documents/DDOT-Made-in-America-Categories-Pay-Items-List.pdf"
+      }
+    ],
+    "edition": "March 16, 2026",
+    "flag_type": "list-level",
+    "flag_name": "Cover statement \"BABA Requirements\"; a \"BABAA\" column on two tables is blank",
+    "flag_legend": "Listed materials are approved for federal-aid projects \"provided they meet\" DDOT's Buy America specifications.",
+    "flag_rule": "Buy America and BABA together, by reference to DDOT specifications",
+    "phase2_explicit": false,
+    "categories_flagged": "Whole list (58 categories), as a condition",
+    "flag_counts": "No product is marked; the BABAA column on the Park Bench and Precast Concrete tables has no entries",
+    "luminaires": "No luminaire category; street lighting is delivered under the DC Smart Street Lighting P3.",
+    "fiber": "No fiber optic cable category.",
+    "conduit": "No electrical conduit category.",
+    "luminaire_category": "none (no luminaire category on the Pre-approved Product List)",
+    "certification": "The prime contractor files the DDOT Made in America Certificate of Compliance for each pay item, with producer documents. The form states a greater-than-65% component cost test, not the FHWA 55% test.",
+    "baba_flag": "no",
+    "baba_notes": "\"DDOT does not certify materials or take responsibility for them as meeting these requirements.\" The certificate cites the Buy American Act, FHWA Buy America and BABA together and names neither Oct 1 date.",
+    "buy_america_guidance_url": "https://ddot.dc.gov/page/contractors-information-center",
+    "access": "read",
+    "confidence": "medium",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "DE",
     "agency": "Delaware Department of Transportation",
-    "list_name": "DelDOT Approved Product Lists (no luminaire list)",
+    "list_name": "Approved Product Lists",
     "url": "https://materialsandresearch.deldot.gov/index.php/Approved_Product_Lists",
-    "luminaire_category": "none found",
-    "baba_flag": "unclear",
-    "baba_notes": "Not re-fetched this pass; prior notes: no lighting/luminaire list.",
-    "buy_america_guidance_url": "",
-    "confidence": "low",
-    "last_reviewed": "2026-11-09"
+    "lists": [
+      {
+        "name": "Approved Product Lists",
+        "url": "https://materialsandresearch.deldot.gov/index.php/Approved_Product_Lists"
+      },
+      {
+        "name": "Buy America Database (pay items)",
+        "url": "https://deldot.gov/Business/prodlists/xls/BuyAmerica/Buy%20America%20Database_Mar20.xlsx"
+      },
+      {
+        "name": "Buy America Matrix",
+        "url": "https://deldot.gov/Business/prodlists/pdfs/BuyAmerica/BuyAmericaMatrix.pdf"
+      }
+    ],
+    "edition": "Index edited May 27, 2026; each list dated separately",
+    "flag_type": "none",
+    "flag_name": "",
+    "flag_legend": "",
+    "flag_rule": "",
+    "phase2_explicit": false,
+    "categories_flagged": "",
+    "flag_counts": "28 of 35 lists print a disclaimer instead of a flag",
+    "luminaires": "No luminaire list; luminaire pay items are classed Manufactured Product in the pay-item database.",
+    "fiber": "No fiber optic cable list or pay item found.",
+    "conduit": "No conduit list; the HDPE conduit pay item is classed Construction Material and galvanized steel conduit Iron or Steel.",
+    "luminaire_category": "none (no luminaire list)",
+    "certification": "Source of supply submission, with the AASHTO Domestic Materials Self-Certification Form when the contract special provision requires it. A pay-item Buy America Database assigns each item its category.",
+    "baba_flag": "no",
+    "baba_notes": "\"* Inclusion on this APL does not constitute Buy America preference compliance\". The database says bidders \"retain sole responsibility for meeting federal Buy America requirements.\"",
+    "buy_america_guidance_url": "https://deldot.gov/Business/prodlists/index.shtml?dc=buyAmGuidanceRequirements",
+    "access": "read",
+    "confidence": "high",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "FL",
@@ -206,14 +256,37 @@
   {
     "state": "KY",
     "agency": "Kentucky Transportation Cabinet",
-    "list_name": "not found",
-    "url": "",
-    "luminaire_category": "",
-    "baba_flag": "unclear",
-    "baba_notes": "No KYTC luminaire approved list found; only procurement solicitations requiring Buy America compliance.",
-    "buy_america_guidance_url": "",
-    "confidence": "low",
-    "last_reviewed": "2026-11-09"
+    "list_name": "List of Approved Materials (LAM)",
+    "url": "https://transportation.ky.gov/Materials/Documents/LAM.pdf",
+    "lists": [
+      {
+        "name": "List of Approved Materials (LAM)",
+        "url": "https://transportation.ky.gov/Materials/Documents/LAM.pdf"
+      },
+      {
+        "name": "Approved Roadside Hardware and Temporary Traffic Control Devices List",
+        "url": "https://transportation.ky.gov/Materials/Documents/Approved%20Roadside%20Hardware%20and%20Temporary%20Traffic%20Control%20Devices%20List.xlsx"
+      }
+    ],
+    "edition": "Updated daily; copy read stamped 12/14/2026",
+    "flag_type": "none",
+    "flag_name": "",
+    "flag_legend": "",
+    "flag_rule": "",
+    "phase2_explicit": false,
+    "categories_flagged": "",
+    "flag_counts": "\"Buy America\" and \"BABA\" do not appear in the list",
+    "luminaires": "No luminaire category.",
+    "fiber": "No fiber optic cable category.",
+    "conduit": "The conduit list names approved manufacturers only (8 rigid steel, 9 PVC), with no sizes and no Buy America field.",
+    "luminaire_category": "none (no luminaire category on the List of Approved Materials)",
+    "certification": "2026 Standard Specifications 106.04: the contractor submits a Build America, Buy America Certificate before the Notice to Proceed, and each manufacturer or supplier certifies on the AASHTO Domestic Materials Self-Certification Form.",
+    "baba_flag": "no",
+    "baba_notes": "The specification applies the 55% test \"Effective with the October 2026 letting\", where the federal rule goes by obligation date.",
+    "buy_america_guidance_url": "https://transportation.ky.gov/Construction/Pages/Kentucky-Standard-Specifications.aspx",
+    "access": "read",
+    "confidence": "medium",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "LA",
@@ -242,14 +315,41 @@
   {
     "state": "MD",
     "agency": "Maryland Department of Transportation State Highway Administration",
-    "list_name": "Qualified Products List - Traffic Control Materials: 806 / 950.12 Luminaires and Lamps, Roadway LED",
-    "url": "https://roads.maryland.gov/OMT/luminares.pdf",
+    "list_name": "Qualified Products and Producers (index)",
+    "url": "https://roads.maryland.gov/mdotsha/pages/index.aspx?PageId=600",
+    "lists": [
+      {
+        "name": "Qualified Products and Producers (index)",
+        "url": "https://roads.maryland.gov/mdotsha/pages/index.aspx?PageId=600"
+      },
+      {
+        "name": "806 / 950.12 Luminaires and Lamps, Roadway LED",
+        "url": "https://www.roads.maryland.gov/OMT/luminares.pdf"
+      },
+      {
+        "name": "Sourced Materials Categorizations",
+        "url": "https://www.roads.maryland.gov/OMT/SourcedMatls.zip"
+      }
+    ],
+    "edition": "Each list dated separately; luminaire list 03/16/2026",
+    "flag_type": "none",
+    "flag_name": "",
+    "flag_legend": "",
+    "flag_rule": "",
+    "phase2_explicit": false,
+    "categories_flagged": "",
+    "flag_counts": "No Buy America field on the 11 lists checked",
+    "luminaires": "Roadway LED luminaire list (03/16/2026): 19 catalog strings, no Buy America field. Classed Manufactured Product in the categorization workbook.",
+    "fiber": "No fiber optic cable list.",
+    "conduit": "No conduit list; nonmetallic conduit is classed Construction Material and PVC-coated metallic conduit Iron or Steel.",
     "luminaire_category": "806 / 950.12 - Luminaires and Lamps, Roadway LED",
+    "certification": "Manufacturer or producer statement of compliance on the AASHTO Domestic Materials Self-Certification Form, given to the Engineer before the item is incorporated or paid for. From Oct 1, 2026 \"Manufactured in the USA\" means final assembly plus the 55 percent cost requirement.",
     "baba_flag": "no",
-    "baba_notes": "Columns are Product / Producer / Approval / Recert only - no BABA field. Fetched. SHA BABA presentation (roads.maryland.gov/OMT/BABA.pdf, fetched) says 'no products will be removed from any Qualified Product List' for BABA and requires manufacturer certification 'Manufactured in the USA' (Oct 1 2025 = final assembly; Oct 1 2026 = final assembly + 55%) - i.e. project-level certification. Listed catalog strings use MVOLT or U (universal) voltage codes; none show an explicit 480V/HVOLT/XVOLT code, and none carry a BABA flag.",
-    "buy_america_guidance_url": "https://www.roads.maryland.gov/OMT/BABA.pdf",
+    "baba_notes": "\"Since state-only funded projects are not held to BABA requirements, no products will be removed from any Qualified Product List\". The index page carries a general notice naming Oct 1, 2026 and 55 percent, which is not a product flag.",
+    "buy_america_guidance_url": "https://roads.maryland.gov/mdotsha/pages/Index.aspx?PageId=206",
+    "access": "read",
     "confidence": "high",
-    "last_reviewed": "2026-11-09"
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "ME",
@@ -458,14 +558,64 @@
   {
     "state": "PA",
     "agency": "Pennsylvania Department of Transportation",
-    "list_name": "Bulletin 15 (Publication 35) Qualified Products List for Construction - Section 1101.06(c) Arm Mount Luminaires - LED - (Cobra Head)",
+    "list_name": "Bulletin 15 (Publication 35) Qualified Products List for Construction",
     "url": "https://docs.penndot.pa.gov/public/Bureaus/BOCM/BOCM_MTD_LAB/Publications/PUB_35/Current_Edition/Bulletin15.pdf",
+    "lists": [
+      {
+        "name": "Bulletin 15 (Publication 35) Qualified Products List for Construction",
+        "url": "https://docs.penndot.pa.gov/public/Bureaus/BOCM/BOCM_MTD_LAB/Publications/PUB_35/Current_Edition/Bulletin15.pdf"
+      }
+    ],
+    "edition": "Posted 12/13/2026",
+    "flag_type": "per-product",
+    "flag_name": "DMSCF: Yes / No, with \"(N-C)\" on non-compliant products",
+    "flag_legend": "Yes = an AASHTO Domestic Materials Self-Certification Form is on file \"where the manufacturer indicates Buy America/BABA compliance\". No = final assembly in the US but no form on file.",
+    "flag_rule": "Buy America and BABA as self-certified by the manufacturer; not a statement on the 55% test",
+    "phase2_explicit": false,
+    "categories_flagged": "Pipe, signing and marking, drainage, impact attenuators, reinforcing steel and others (35 sections have at least one Yes)",
+    "flag_counts": "About 454 Yes, 3,621 No and 60 \"No, N-C\" of 4,195 rows",
+    "luminaires": "1101.06(c) cobra-head LED luminaires: 26 rows, all DMSCF \"No\". No high-mast section.",
+    "fiber": "No fiber optic cable category.",
+    "conduit": "No conduit products listed; lighting conduit is approved from catalog cuts.",
     "luminaire_category": "1101.06(c) Arm Mount Luminaires - LED - (Cobra Head) (no high-mast or underpass luminaire section)",
+    "certification": "Form CS-4171 Certificate of Compliance with each shipment. Line 8 is a Buy America and BABA check box, and an unchecked box means the product is deemed non-compliant. Steel also falls under the Pennsylvania Steel Products Procurement Act, a state law.",
     "baba_flag": "yes",
-    "baba_notes": "Family-level listings (no CCT/voltage/catalog strings). Only the Acuity ATB0 and ATB2 rows carry a BABA note: 'Product must be ordered with the BAA option to receive BABA/BAA product certification of the completed manufactured product.' Other listed families (Cooper ARCH/ARCH-L/ARCH-M/ARCH-N from Juarez MX plant; ARCH1-ARCH4 from Americus GA plant; Cree Traveyo; Current Evolve ERL1/ERL2/ERLH; Leotek CV/GC2/GCJ/GCL/GCM; Signify Lumec RoadFocus RFL/RFM/RFS/RPS from Littlestown PA) have no BABA note. Elsewhere in B15 PennDOT uses 'NOT Buy America and Build America (BABA) compliant ... De Minimis' notes and '-USA suffix ... BABA certifiable' notes, none on luminaires. DMSCF column = 'No' for all luminaire rows. Bulletin15.pdf fetched directly.",
+    "baba_notes": "\"The Department makes no assertion that the products listed in Bulletin 15 comply with the 55% rule requirement.\" The column is refreshed monthly from the AASHTO repository. The two Acuity Autobahn rows say the product must be ordered with the BAA option.",
     "buy_america_guidance_url": "https://www.pa.gov/agencies/penndot/programs-and-doing-business/construction/pennsylvania-steel-products-procurement-act-fhwa-buy-america",
+    "access": "read",
     "confidence": "high",
-    "last_reviewed": "2026-11-09"
+    "last_reviewed": "2026-12-15"
+  },
+  {
+    "state": "PR",
+    "agency": "Puerto Rico Highway and Transportation Authority",
+    "list_name": "No product list found; Standard Specifications (2005)",
+    "url": "",
+    "lists": [
+      {
+        "name": "No product list found; Standard Specifications (2005)",
+        "url": "https://act.dtop.pr.gov/manual-de-especificaciones-estandares"
+      }
+    ],
+    "edition": "2005",
+    "flag_type": "unknown",
+    "flag_name": "",
+    "flag_legend": "",
+    "flag_rule": "",
+    "phase2_explicit": false,
+    "categories_flagged": "",
+    "flag_counts": "",
+    "luminaires": "No product list found.",
+    "fiber": "No product list found.",
+    "conduit": "No product list found.",
+    "luminaire_category": "none found",
+    "certification": "2005 Standard Specifications 106.06 require a manufacturer's Certificate of Compliance. The general provisions posted contain no Buy America clause; any requirement would be in contract special provisions, which are not posted.",
+    "baba_flag": "unclear",
+    "baba_notes": "The authority's site could be read only in part (certificate errors and a 502 error), so this should be confirmed in a browser.",
+    "buy_america_guidance_url": "",
+    "access": "partly read",
+    "confidence": "low",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "RI",
@@ -506,14 +656,37 @@
   {
     "state": "TN",
     "agency": "Tennessee Department of Transportation",
-    "list_name": "TDOT QPL / Proprietary Products",
-    "url": "https://www.tn.gov/tdot/materials-and-tests/research---product-evaluation-and-qualified-products-list.html",
-    "luminaire_category": "no luminaire QPL category found; local-agency proprietary lighting approvals only",
-    "baba_flag": "unclear",
-    "baba_notes": "QPL requires Domestic Materials Self-Certification Form for submissions; proprietary-item approvals (e.g. City of Knoxville lighting) require compliance with BABA per 23 USC 313 / 23 CFR 635.410 (project-level). No product-level luminaire flags.",
-    "buy_america_guidance_url": "",
-    "confidence": "low",
-    "last_reviewed": "2026-11-09"
+    "list_name": "TDOT Qualified Products List (monthly report)",
+    "url": "https://www.tn.gov/content/dam/tn/tdot/hq-materials-tests/qpl/Monthly_QPL.pdf",
+    "lists": [
+      {
+        "name": "TDOT Qualified Products List (monthly report)",
+        "url": "https://www.tn.gov/content/dam/tn/tdot/hq-materials-tests/qpl/Monthly_QPL.pdf"
+      },
+      {
+        "name": "QPL page",
+        "url": "https://www.tn.gov/tdot/materials-and-tests/research---product-evaluation-and-qualified-products-list.html"
+      }
+    ],
+    "edition": "Printed 12/02/2026",
+    "flag_type": "per-product",
+    "flag_name": "BABA COMPLIANT / BABA EXEMPT / BABA NONCOMPLIANT, as a note under the trade name",
+    "flag_legend": "\"Products that meet the federal definitions for domestic compliance for products and materials will be eligible for use on federally funded projects.\"",
+    "flag_rule": "Federal domestic requirements as declared by the manufacturer on TDOT and AASHTO forms; phase not stated on the list",
+    "phase2_explicit": false,
+    "categories_flagged": "Geotextiles 74, roadside hardware 42, MASH safety hardware 29, traffic control materials 23, reflective sheeting 19, erosion control 12 and others",
+    "flag_counts": "250 compliant, 1,181 exempt and 4 noncompliant of 3,386 entries",
+    "luminaires": "No luminaire category.",
+    "fiber": "No fiber optic cable category.",
+    "conduit": "No conduit category; pull boxes carry no BABA note.",
+    "luminaire_category": "none (no luminaire category on the QPL)",
+    "certification": "To be listed, manufacturers file TDOT's Manufactured Product Domestic Certification Form and the AASHTO self-certification form. On projects, Special Provision 106BA requires a certification with each delivery of a manufactured product.",
+    "baba_flag": "yes",
+    "baba_notes": "\"The Tennessee Department of Transportation is not responsible for the BABA declaration of any product on the Department's Qualified Products List (QPL).\" TDOT's form asks for percent domestic content for \"lettings after December 1st, 2026\", but the note on the list does not say which test a product met.",
+    "buy_america_guidance_url": "https://www.tn.gov/content/dam/tn/tdot/construction/special-provisions/Const-106BA.pdf",
+    "access": "read",
+    "confidence": "high",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "TX",
@@ -542,14 +715,37 @@
   {
     "state": "VA",
     "agency": "Virginia Department of Transportation",
-    "list_name": "Materials Approved Lists (Nov 6 2026)",
+    "list_name": "Materials Approved Lists",
     "url": "https://www.vdot.virginia.gov/media/vdotvirginiagov/doing-business/technical-guidance-and-support/materials/materials-approved-list_acc.pdf",
+    "lists": [
+      {
+        "name": "Materials Approved Lists",
+        "url": "https://www.vdot.virginia.gov/media/vdotvirginiagov/doing-business/technical-guidance-and-support/materials/materials-approved-list_acc.pdf"
+      },
+      {
+        "name": "Pre-Approved Traffic Control Device Listing (Dec 8, 2026)",
+        "url": "https://www.vdot.virginia.gov/media/vdotvirginiagov/doing-business/technical-guidance-and-support/traffic-operations/traffic-control-devices/APPROVED_LISTING_12.08.26-_acc120926_RM.pdf"
+      }
+    ],
+    "edition": "December 11, 2026",
+    "flag_type": "list-level",
+    "flag_name": "Footnote on each list: \"Some or all materials on this list are believed by VDOT to fall under 'Buy America' requirements or 'BABA requirements'\"",
+    "flag_legend": "Says which lists the rules apply to, not which products comply.",
+    "flag_rule": "Applicability of Buy America (iron and steel) and BABA (construction materials and manufactured products)",
+    "phase2_explicit": false,
+    "categories_flagged": "43 of 81 lists carry the \"believed to fall under\" note and 27 the \"not believed\" note",
+    "flag_counts": "No product is flagged compliant",
+    "luminaires": "No luminaire category on either list.",
+    "fiber": "No fiber optic cable category on either list.",
+    "conduit": "The traffic control device listing has HDPE, PVC and rigid metal conduit sections (14 two-inch HDPE rows, 7 rigid metal rows) with no Buy America field.",
     "luminaire_category": "none (no luminaire list in Materials Approved Lists)",
+    "certification": "Special Provision SP107-003100-01 (Oct 1, 2026): Forms C-76 (iron and steel), C-76A (construction materials) and C-76B (manufactured products) on delivery, before the material is incorporated. It states the greater-than-55% component test.",
     "baba_flag": "no",
-    "baba_notes": "Fetched; has BABA statements per list (SP102-000510-02, SP107-003000-00) but no luminaire category. No separate VDOT luminaire list found.",
-    "buy_america_guidance_url": "",
-    "confidence": "medium",
-    "last_reviewed": "2026-11-09"
+    "baba_notes": "\"VDOT does not certify materials or take responsibility for them as meeting these requirements; the Contractor has this responsibility\". VDOT posted a domestic products update and webinar on Nov 18-19, 2026.",
+    "buy_america_guidance_url": "https://www.vdot.virginia.gov/doing-business/technical-guidance-and-support/construction/",
+    "access": "read",
+    "confidence": "high",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "VT",
@@ -591,13 +787,48 @@
     "state": "WV",
     "agency": "West Virginia Division of Highways",
     "list_name": "Division Approved Product Lists (APLs)",
-    "url": "https://transportation.wv.gov/node/71",
-    "luminaire_category": "none; lighting-related APLs are connector kits, wire & cable, LED sign lighters, conduit",
+    "url": "https://transportation.wv.gov/business/materials-testing-and-certification/division-approved-product-lists-apls",
+    "lists": [
+      {
+        "name": "Division Approved Product Lists (APLs)",
+        "url": "https://transportation.wv.gov/business/materials-testing-and-certification/division-approved-product-lists-apls"
+      },
+      {
+        "name": "662.002.007 LED Roadway Fixtures",
+        "url": "https://transportation.wv.gov/apl-662002007-led-roadway-fixtures-492026"
+      },
+      {
+        "name": "662.002.020 High Mast Tower Fixtures",
+        "url": "https://transportation.wv.gov/apl-662002020-9302025"
+      },
+      {
+        "name": "715.42.10.1 Rigid Galvanized Conduit",
+        "url": "https://transportation.wv.gov/apl-71542101-rigid-galvanized-conduit-5222025"
+      },
+      {
+        "name": "715.042.010.X Flexible Electrical Conduit",
+        "url": "https://transportation.wv.gov/apl-715042010x-7152025"
+      }
+    ],
+    "edition": "Each list dated separately; LED roadway 4/9/2026, high mast 9/30/2025",
+    "flag_type": "none",
+    "flag_name": "",
+    "flag_legend": "",
+    "flag_rule": "",
+    "phase2_explicit": false,
+    "categories_flagged": "",
+    "flag_counts": "No Buy America text on the 12 lists checked",
+    "luminaires": "LED Roadway Fixtures (8 rows) and High Mast Tower Fixtures (6 new-construction rows), with no Buy America field.",
+    "fiber": "No fiber optic cable list.",
+    "conduit": "Rigid galvanized conduit (3 sources: Wheatland Tube, Western Tube, Nucor Tubular Products) and one HDPE row (Atkore), with no sizes and no Buy America field.",
+    "luminaire_category": "662.002.007 LED Roadway Fixtures; 662.002.020 High Mast Tower Fixtures",
+    "certification": "MP 106.10.50 (July 21, 2026): the contractor furnishes a notarized Certificate of Compliance for the project. It sets a final assembly standard from Oct 1, 2025 and a 55 percent standard from Oct 1, 2026, by obligation date.",
     "baba_flag": "no",
-    "baba_notes": "No luminaire APL. MP 106.10.50 gives BA acceptance (project-level).",
-    "buy_america_guidance_url": "https://webapps.transportation.wv.gov/TWS/WVDOTDocumentStorageMigration/PDF/Transportation/highways/mcst/Material%20Procedures/2025%20MPs/F_106.10.50-25.pdf",
-    "confidence": "medium",
-    "last_reviewed": "2026-11-09"
+    "baba_notes": "MP 106.10.50 Attachment 2 classes each material code (luminaires are Manufactured Material) but does not rate products. Two Cooper model strings begin \"BAA-\" as part of the model code. The West Virginia American Steel Act, a state law, also applies.",
+    "buy_america_guidance_url": "https://webapps.transportation.wv.gov/tws/Materials/mps/FMP106105026withattachments.pdf",
+    "access": "read",
+    "confidence": "high",
+    "last_reviewed": "2026-12-15"
   },
   {
     "state": "WY",
