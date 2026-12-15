@@ -1,10 +1,22 @@
-# BABA Luminaire Index
+# BABA Highway Products
 
-A weekly list of roadway and area luminaires that are on state DOT approved product lists **and** have documented
-FHWA Buy America (BABA) compliance for manufactured products (23 CFR 635.410):
+Highway lighting, conduit and fiber products with documented Buy America (BABA) evidence, checked weekly against
+state DOT approved product lists.
 
-1. Final assembly in the United States (projects obligated on/after Oct 1, 2025), and
-2. Domestic components costing more than 55% of total component cost (projects obligated on/after Oct 1, 2026).
+**Website:** https://babaqpl.github.io/states/
+
+Manufactured products are checked against 23 CFR 635.410:
+
+1. Final assembly in the United States (projects obligated on or after Oct 1, 2025)
+2. Domestic components over 55% of total component cost (projects obligated on or after Oct 1, 2026)
+
+Conduit and fiber optic cable are not manufactured products. Their pages cite the sections that apply instead:
+23 CFR 635.410(b) for steel and 2 CFR part 184 for construction materials.
+
+This is an independent research aid, not a certification, and is not affiliated with FHWA or any state DOT. Get the
+manufacturer's project-specific certification and confirm acceptance with the DOT.
+
+Corrections: please open an issue.
 
 Open `index.html` for the start page (one card per list). `compliance.html` holds the rule references, the compliant
 families and the state DOT lists reviewed; weekly snapshots of it are in `archive/`.
@@ -23,7 +35,7 @@ state DOT prints as Phase 2 at that voltage, at any color temperature (there is 
 both. `fixtures-3k.html` and `fixtures-4k.html` are 480V filters. Listings
 with a placeholder voltage code are not shown. `data/site.json` has `"show_unlisted": false`: every page shows only rows that a state DOT list
 prints, with that exact model number, as Buy America compliant for projects obligated on or after Oct 1, 2026. Setting it to
-`true` and re-running the build scripts restores the earlier design (commit `817d028`), which also showed TxDOT rows with the
+`true` and re-running the build scripts restores the earlier design, which also showed TxDOT rows with the
 3000K option swapped in, the Current Lighting / Cree Lighting 480V 3000K section, and the index verification queue. That data
 and the `.ies` files in `ies/current/` and `ies/cree/` stay in the repo; only the rendering changes.
 
