@@ -81,11 +81,14 @@ def badge(key):
 
 # What a state DOT list prints about Buy America: flag_type -> (label, badge tone, sort rank, meaning).
 FLAG = {
-    "per-product": ("Per product", "info", 1, "The list prints a Buy America value against each product."),
+    "per-product": ("Per product", "info", 1,
+                    "The list prints a Buy America compliance value against each product, without naming the 55% test or Oct 1, 2026."),
     "separate-list": ("Separate list", "info", 2, "The DOT publishes Buy America status in a separate list or repository."),
-    "list-level": ("List-level", "info", 3, "A condition on the whole list or category, not a value per product."),
-    "none": ("No flag", "muted", 4, "The list prints nothing about Buy America; compliance is certified for each project."),
-    "unknown": ("Not read", "warn", 5, "The list could not be read, so nothing is claimed either way."),
+    "requirement": ("Requirement marked", "muted", 3,
+                    "The list marks which products need a Buy America certificate or which rule applies. It does not say which comply."),
+    "list-level": ("List-level", "muted", 4, "A statement or condition on the whole list or category, not a value per product."),
+    "none": ("No flag", "muted", 5, "The list prints no Buy America value; compliance is certified for each project."),
+    "unknown": ("Not read", "warn", 6, "The list could not be read, so nothing is claimed either way."),
 }
 PHASE2_FLAG = ("Per product · Phase 2", "ok", 0,
                "A per-product value whose DOT wording names Oct 1, 2026 or the 55% domestic component test.")
