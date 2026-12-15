@@ -20,7 +20,8 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-UA = "BABA-luminaire-index/1.0 (+https://github.com/pantsmandatory/BABA)"
+# Generic client name on purpose: no account name or repository address is sent to the sites checked.
+UA = "state-dot-list-check/1.0"
 
 
 def normalize(body: bytes, content_type: str) -> bytes:
