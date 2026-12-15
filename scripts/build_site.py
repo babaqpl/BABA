@@ -32,7 +32,7 @@ STATE_NAMES = {
     "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon",
     "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota",
     "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia",
-    "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming",
+    "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming", "PR": "Puerto Rico",
 }
 
 
@@ -77,6 +77,39 @@ BADGE = {
 def badge(key):
     label, tone = BADGE.get(key, (key or "—", "muted"))
     return f'<span class="badge {tone}">{e(label)}</span>'
+
+
+# What a state DOT list prints about Buy America: flag_type -> (label, badge tone, sort rank, meaning).
+FLAG = {
+    "per-product": ("Per product", "info", 1,
+                    "The list prints a Buy America compliance value against each product, without naming the 55% test or Oct 1, 2026."),
+    "separate-list": ("Separate list", "info", 2, "The DOT publishes Buy America status in a separate list or repository."),
+    "requirement": ("Requirement marked", "muted", 3,
+                    "The list marks which products need a Buy America certificate or which rule applies. It does not say which comply."),
+    "list-level": ("List-level", "muted", 4, "A statement or condition on the whole list or category, not a value per product."),
+    "none": ("No flag", "muted", 5, "The list prints no Buy America value; compliance is certified for each project."),
+    "unknown": ("Not read", "warn", 6, "The list could not be read, so nothing is claimed either way."),
+}
+PHASE2_FLAG = ("Per product · Phase 2", "ok", 0,
+               "A per-product value whose DOT wording names Oct 1, 2026 or the 55% domestic component test.")
+LEGACY_FLAG = {"yes": "per-product", "no": "none", "unclear": "unknown"}
+
+
+def flag_key(source):
+    """Key for the badge, the filter and the default order of a state list."""
+    t = source.get("flag_type") or LEGACY_FLAG.get(source.get("baba_flag"), "unknown")
+    if t == "per-product" and source.get("phase2_explicit"):
+        return "phase2"
+    return t if t in FLAG else "unknown"
+
+
+def flag_meta(key):
+    return PHASE2_FLAG if key == "phase2" else FLAG[key]
+
+
+def flag_badge(source):
+    label, tone, _, meaning = flag_meta(flag_key(source))
+    return f'<span class="badge {tone}" title="{e(meaning)}">{e(label)}</span>'
 
 
 def td(content, cls="", full=None):
@@ -134,7 +167,7 @@ def source_rows(sources, status):
             f'<tr data-search="{e((state + " " + STATE_NAMES.get(state, "") + " " + s.get("agency", "")).lower())}" data-states="{e(state)}">'
             + vtd(f'<strong>{e(state)}</strong> <span class="muted">{e(STATE_NAMES.get(state, ""))}</span>')
             + vtd(link(s.get("url"), s.get("list_name") or "Product list"), "", "", s.get("list_name"))
-            + vtd(badge(s.get("baba_flag")), "1", "c-b")
+            + vtd(flag_badge(s), "1", "c-b")
             + vtd(check, "1")
             + vtd(e(s.get("luminaire_category")), "2", "muted", s.get("luminaire_category"))
             + vtd(guide, "2")
@@ -277,11 +310,12 @@ def view_slider(labels):
 # One navigation bar for every page, so no page links to an out-of-date set of pages.
 NAV_PAGES = [("index.html", "Start"), ("fixtures-480v.html", "480V fixtures"), ("fixtures-120-277v.html", "120–277V fixtures"),
              ("fixtures-3k.html", "480V 3000K only"), ("fixtures-4k.html", "480V 4000K only"),
-             ("fiber.html", "Fiber products"), ("leads.html", "Leads to verify"), ("compliance.html", "Rules & state lists")]
+             ("fiber.html", "Fiber products"), ("conduit.html", "Conduit"), ("leads.html", "Leads to verify"), ("states.html", "State QPL overview"), ("compliance.html", "Rules & state lists")]
 
 
 def site_nav(current):
-    pages = [(f, t) for f, t in NAV_PAGES if f != "leads.html" or (DATA / "leads.json").exists()]
+    pages = [(f, t) for f, t in NAV_PAGES if (f != "leads.html" or (DATA / "leads.json").exists())
+             and (f != "conduit.html" or (DATA / "conduit.json").exists())]
     return " · ".join(f"<strong>{e(t)}</strong>" if f == current else f'<a href="{f}">{e(t)}</a>' for f, t in pages)
 
 
@@ -306,7 +340,7 @@ def render(build_date):
     pending.sort(key=key)
 
     states_covered = sorted({s.get("state") for s in sources})
-    flagged = sum(1 for s in sources if s.get("baba_flag") == "yes")
+    flagged = sum(1 for s in sources if flag_key(s) in ("phase2", "per-product"))
     changed = sum(1 for s in status.values() if s.get("state") == "changed")
     state_opts = "".join(
         f'<option value="{e(c)}">{e(c)} – {e(STATE_NAMES.get(c, c))}</option>' for c in states_covered
@@ -381,7 +415,8 @@ manufacturer's project-specific Buy America certification and confirm with the D
 {('<h2>Verification queue</h2><p class="small muted">On a DOT list, but only one test (or neither) is documented so far, or the claim is not specific to FHWA rules.</p>' + view_table(prod_headers, product_rows(pending), "Nothing in the queue.")) if show_queue else ""}
 
 <h2>State DOT product lists</h2>
-<p class="small muted">"Flags Buy America" means the list itself marks compliance. Weekly check shows whether the list page changed since the previous run.</p>
+<p class="small muted">"Flags Buy America" shows whether the list itself prints a Buy America value. Weekly check shows whether the list page changed since the previous run.
+What each list prints, and for which products: <a href="states.html">State QPL overview</a>.</p>
 {view_table(src_headers, source_rows(sources, status), "No sources yet.")}
 
 <footer>
@@ -417,17 +452,26 @@ def render_home(build_date):
 
     fiber = load("fiber.json", {})
     leads = load("leads.json", {})
-    n_leads = len(leads.get("luminaires", [])) + len(leads.get("fiber", []))
+    n_leads = len(leads.get("luminaires", [])) + len(leads.get("fiber", [])) + len(leads.get("conduit", []))
     tiles = [
         ("fixtures-480v.html", "480V luminaires", "Roadway, high mast and underpass", count(480)),
         ("fixtures-120-277v.html", "120–277V luminaires", "Roadway, high mast and underpass", count("120-277")),
         ("fiber.html", "Fiber products", "Multimode 62.5 µm, single-mode and cabinet hardware", f'{len(fiber.get("products", []))} products'),
     ]
+    conduit = load("conduit.json", {})
+    if conduit:
+        tiles.append(("conduit.html", "Conduit", "2-inch HDPE and rigid metal conduit, with the rule for each material",
+                      f'{len(conduit.get("rows", []))} listings'))
     if leads:
         tiles.append(("leads.html", "Leads to verify", "Flagged by a DOT or maker, but not yet a Phase 2 statement",
                       f"{n_leads} leads, kept separate from the lists above"))
-    tiles.append(("compliance.html", "Rules and state lists", "23 CFR 635.410 references and the state DOT lists reviewed",
-                  f'{len(load("sources.json", []))} state DOT lists'))
+    sources = load("sources.json", [])
+    n_flag = sum(1 for s in sources if flag_key(s) in ("phase2", "per-product"))
+    if (ROOT / "scripts" / "build_states.py").exists():
+        tiles.append(("states.html", "State QPL overview", "What each state DOT list prints about Buy America, and for which products",
+                      f"{n_flag} of {len(sources)} lists print a per-product flag"))
+    tiles.append(("compliance.html", "Rules and state lists", "23 CFR 635.410 references and the weekly check of each DOT list",
+                  f"{len(sources)} state DOT lists"))
     cards = "".join(f'<a class="tile" href="{f}"><div class="t">{e(t)}</div><div class="s">{e(s)}</div><div class="n">{e(n)}</div></a>'
                     for f, t, s, n in tiles)
     return f"""<!doctype html>

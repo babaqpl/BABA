@@ -8,6 +8,8 @@ FHWA Buy America (BABA) compliance for manufactured products (23 CFR 635.410):
 
 Open `index.html` for the start page (one card per list). `compliance.html` holds the rule references, the compliant
 families and the state DOT lists reviewed; weekly snapshots of it are in `archive/`.
+`states.html` is the state-by-state overview: whether each DOT's approved or qualified products list prints a Buy America
+indicator, what it is called, which rule it refers to and which products carry it.
 
 Fixture pages list DOT-certified fixtures with downloadable `.ies` files and manufacturer cut sheets:
 `fixtures-480v.html` and `fixtures-120-277v.html` are the full lists by voltage, `fixtures-3k.html` and `fixtures-4k.html`
@@ -40,7 +42,7 @@ Fixture page first source: TxDOT's Roadway Illumination MPL, "Compliant v5" entr
 
 | File | Purpose |
 | --- | --- |
-| `data/sources.json` | One entry per state DOT approved/qualified product list (URL, luminaire category, whether it flags Buy America). |
+| `data/sources.json` | One entry per state DOT approved/qualified product list: URL, what the list prints about Buy America (`flag_type`, `flag_name`, `flag_rule`, `phase2_explicit`), the products that carry the flag, and how compliance is certified otherwise. |
 | `data/luminaires.json` | Luminaire entries with DOT listing(s) and evidence. Edited by hand. |
 | `data/rule.json` | Summary of the federal rule shown at the top of the page. |
 | `data/source_status.json` | Written by the weekly check: content hash and changed/unchanged per list. |
@@ -49,9 +51,11 @@ Fixture page first source: TxDOT's Roadway Illumination MPL, "Compliant v5" entr
 | `ies/<manufacturer>/` | Copies of manufacturer .ies files; each entry links to its source. |
 | `cutsheets/<manufacturer>/` | Copies of cut sheets whose official site blocks automated downloads. |
 | `scripts/build_fixtures.py` | Builds the fixture pages from `data/fixtures.json` and `data/site.json`. |
+| `data/conduit.json` / `scripts/build_conduit.py` | `conduit.html`: 2-inch HDPE and rigid metal conduit flagged for Buy America on a state DOT list, plus the CFR sections for steel products and construction materials. |
 | `data/leads.json` / `scripts/build_leads.py` | `leads.html`: Buy America clues that are not a state DOT Phase 2 statement for an exact model number (kept apart from the fixture pages). |
+| `scripts/build_states.py` | Builds `states.html`, the state-by-state overview of what each DOT list prints about Buy America, from `data/sources.json`. |
 | `scripts/check_sources.py` | Downloads each DOT list and flags lists that changed since last week. |
-| `.github/workflows/weekly-update.yml` | Runs both scripts every Monday, commits the pages, and opens an issue listing changed DOT lists. |
+| `.github/workflows/weekly-update.yml` | Runs the check and the build scripts every Monday, commits the pages, and opens an issue listing changed DOT lists. |
 
 An entry appears in the **Compliant luminaires** table only when `final_assembly_us` and `domestic_content_55` are
 both `"stated"`. Everything else is shown in the **Verification queue**.

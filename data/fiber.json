@@ -116,7 +116,8 @@
       "notes": [
         "Can be set up as a modular splice housing.",
         "Corning's eCatalog shows no BABA/BEAD-BABA flag and no -US variant for this part (checked Nov 2026).",
-        "FDOT approval is per project (e.g. 'Approved for Project 417545-1-52-01 only')."
+        "FDOT approval is per project (e.g. 'Approved for Project 417545-1-52-01 only').",
+        "NCDOT's ITS and Signals QPL (Feb 2026) marks this model \"Meets BABA: No\"."
       ]
     },
     {
@@ -148,7 +149,8 @@
         }
       ],
       "notes": [
-        "Corning's eCatalog shows no BABA/BEAD-BABA flag and no -US variant for this part (checked Nov 2026)."
+        "Corning's eCatalog shows no BABA/BEAD-BABA flag and no -US variant for this part (checked Nov 2026).",
+        "NCDOT's ITS and Signals QPL (Feb 2026) marks this model \"Meets BABA: No\"."
       ]
     },
     {
@@ -240,7 +242,8 @@
       "evidence": [],
       "notes": [
         "Corning's eCatalog shows no BABA/BEAD-BABA flag and no -US variant for this part (checked Nov 2026).",
-        "Not found on a DOT list; FDOT lists the WIC wall-mount center instead."
+        "Not found on a DOT list; FDOT lists the WIC wall-mount center instead.",
+        "NCDOT's ITS and Signals QPL (Feb 2026) marks this model \"Meets BABA: No\"."
       ]
     },
     {
@@ -276,7 +279,8 @@
       ],
       "notes": [
         "Spec sheet not verified (corning.com blocks automated access).",
-        "Corning's eCatalog shows no BABA/BEAD-BABA flag and no -US variant for this part (checked Nov 2026)."
+        "Corning's eCatalog shows no BABA/BEAD-BABA flag and no -US variant for this part (checked Nov 2026).",
+        "NCDOT's ITS and Signals QPL (Feb 2026) marks this model \"Meets BABA: No\"."
       ]
     },
     {
@@ -589,6 +593,70 @@
       "notes": [
         "Corning's BABAA page (not readable from here; seen in search results only) reportedly lists indoor, indoor/outdoor and outdoor cable as 'Produced in the United States' under 2 CFR 184. No part-level flag in eCatalog.",
         "Ask Corning for the '-US' (BABA) version of the part number and a project certificate; standard SKUs may use non-domestic fiber."
+      ]
+    },
+    {
+      "id": "altos-sm-zu4-us-odot",
+      "category": "sm",
+      "name": "ALTOS loose tube, gel-free (-US part families on Ohio's list)",
+      "part_number": "xxxZU4-T4122D20-US, xxxZU4-T4722D20-US, xxxZU4-T4F22D20-US (xxx = strand count)",
+      "fiber": "SMF-28 Ultra G.652.D/G.657.A1 (Z); ODOT does not print the fiber type",
+      "jacket": "Black",
+      "rating": "Outdoor loose tube; T4722 and T4F22 are all-dielectric",
+      "counts": "by strand count (xxx)",
+      "basis": "Construction material (2 CFR 184.6(a)(4)–(5)): preform, draw, buffering, stranding, jacketing all in US",
+      "corning_baba": "family",
+      "spec_sheet": {},
+      "dot_listings": [
+        {
+          "state": "OH",
+          "list_name": "ODOT Traffic Authorized Products (TAP) List – 904.01 Fiber Optic Cable, BABA Compliant: Yes",
+          "listing_id": "TAP 904.01 · BABA Compliant: Yes",
+          "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/fiber-optic-cable"
+        }
+      ],
+      "evidence": [
+        {
+          "summary": "ODOT TAP 904.01 Fiber Optic Cable table, last modified 2026-10-16",
+          "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/fiber-optic-cable"
+        }
+      ],
+      "notes": [
+        "ODOT prints three ALTOS part families with the -US suffix and \"BABA Compliant: Yes\": Loose Tube Gel Free (T4122), All Dielectric with FastAccess (T4722) and Binderless FastAccess (T4F22).",
+        "The same table marks Belden TR-SLD-xxx-NRU single-mode cable \"No\". It has no 62.5 µm multimode row and no legend.",
+        "Read Dec 15, 2026 from the data file the ODOT page loads."
+      ]
+    },
+    {
+      "id": "altos-sm-eu4-t4700-ncdot",
+      "category": "sm",
+      "name": "ALTOS loose tube single-mode (North Carolina's listed parts)",
+      "part_number": "006EU4-T4700D20, 012EU4-T4700D20, 024EU4-T4700D20, 036EU4-T4700D20, 048EU4-T4700D20, 072EU4-T4700D20, 096EU4-T4700D20, 144EU4-T4700D20",
+      "fiber": "OS2 G.652.D (E)",
+      "jacket": "Black",
+      "rating": "Outdoor loose tube",
+      "counts": "6, 12, 24, 36, 48, 72, 96, 144F",
+      "basis": "Construction material (2 CFR 184.6(a)(4)–(5)): preform, draw, buffering, stranding, jacketing all in US",
+      "corning_baba": "not stated",
+      "spec_sheet": {},
+      "dot_listings": [
+        {
+          "state": "NC",
+          "list_name": "NCDOT ITS and Signals Qualified Products List (2024 list, Feb 2026) – Fiber Optic Cable, Single Mode Loose Tube Altos, Meets BABA: Yes",
+          "listing_id": "ITS and Signals QPL · Meets BABA: Yes",
+          "url": "https://connect.ncdot.gov/resources/safety/Pages/ITS-and-Signals-Qualified-Products.aspx"
+        }
+      ],
+      "evidence": [
+        {
+          "summary": "NCDOT ITS and Signals QPL workbook (file dated September 23, 2026)",
+          "url": "https://connect.ncdot.gov/resources/safety/Pages/ITS-and-Signals-Qualified-Products.aspx"
+        }
+      ],
+      "notes": [
+        "NCDOT's \"Meets BABA\" value is declared by the manufacturer; NCDOT calls its BABA indicator \"informational only\" and still wants a certification with each shipment.",
+        "The same list marks seven OFS single-mode cables \"No\" and leaves 53 cable rows blank. It lists no multimode cable.",
+        "These part numbers do not carry Corning's -US suffix; confirm the BABA version with Corning before ordering."
       ]
     },
     {

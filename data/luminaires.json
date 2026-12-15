@@ -1463,5 +1463,905 @@
     ],
     "notes": "Florida does not state a phase. Caltrans separately flags specific ERL1/ERL2 3000K rows as Phase 2 (see the Caltrans entries). ALDOT codes ERL2_5_xx_xx_40_GRAY as N1 (not compliant); TxDOT requires project-level certification.",
     "last_verified": "2026-11-09"
+  },
+  {
+    "id": "oh-led-conventional-cooper-lighting-archeon-small-medium-or-large",
+    "manufacturer": "Cooper Lighting",
+    "model": "Archeon (Small, Medium or Large)",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-conventional-cooper-lighting-archeon-contemporary-arch1-2-3-4",
+    "manufacturer": "Cooper Lighting",
+    "model": "Archeon Contemporary ARCH1,2,3,4",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-conventional-american-electric-lighting-acuity-brands-autobahn-atbm",
+    "manufacturer": "American Electric Lighting (Acuity Brands)",
+    "model": "Autobahn ATBM",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-conventional-american-electric-lighting-acuity-brands-autobahn-atbl",
+    "manufacturer": "American Electric Lighting (Acuity Brands)",
+    "model": "Autobahn ATBL",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-conventional-current-lighting-erl1-erl2-erl6",
+    "manufacturer": "Current Lighting",
+    "model": "ERL1, ERL2, ERL6",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-conventional-current-lighting-evolve-ernc-ernm",
+    "manufacturer": "Current Lighting",
+    "model": "Evolve ERNC, ERNM",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-conventional-lumec-by-signify-roadfocus-led-cobra-head",
+    "manufacturer": "Lumec by Signify",
+    "model": "RoadFocus LED Cobra Head",
+    "product_type": "Conventional LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Conventional",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-high-mast-holophane-hmled-4",
+    "manufacturer": "Holophane",
+    "model": "HMLED-4",
+    "product_type": "High Mast LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "High Mast",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-high-mast-chm-lighting-cled2-and-cled4-high-mast",
+    "manufacturer": "CHM Lighting",
+    "model": "CLED2 and CLED4 high mast",
+    "product_type": "High Mast LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "High Mast",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y*",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns. ODOT prints BABA 55% as \"Y*\" for \"CLED2, CLED3, CLED4 HM\" with the note \"CLED2 & CLED 4 BABA 55%\", so CLED3 is left out here.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-high-mast-lumec-by-signify-hi-focus",
+    "manufacturer": "Lumec by Signify",
+    "model": "Hi Focus",
+    "product_type": "High Mast LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "High Mast",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-underpass-current-lighting-efm1",
+    "manufacturer": "Current Lighting",
+    "model": "EFM1",
+    "product_type": "Underpass LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Underpass",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-underpass-current-lighting-ewas",
+    "manufacturer": "Current Lighting",
+    "model": "EWAS",
+    "product_type": "Underpass LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Underpass",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-underpass-cooper-lighting-upw-underpass-wall-mount",
+    "manufacturer": "Cooper Lighting",
+    "model": "UPW Underpass Wall Mount",
+    "product_type": "Underpass LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Underpass",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-underpass-signify-lumec-philips-tulm-tunnelview",
+    "manufacturer": "Signify/Lumec (Philips)",
+    "model": "TULM (TunnelView)",
+    "product_type": "Underpass LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Underpass",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-decorative-low-profile-holophane-mongoose-mongoose-medium",
+    "manufacturer": "Holophane",
+    "model": "Mongoose, Mongoose Medium",
+    "product_type": "Decorative Low-Profile LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Decorative Low-Profile",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-decorative-low-profile-cooper-lighting-ussl",
+    "manufacturer": "Cooper Lighting",
+    "model": "USSL",
+    "product_type": "Decorative Low-Profile LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Decorative Low-Profile",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-decorative-low-profile-cooper-lighting-navion",
+    "manufacturer": "Cooper Lighting",
+    "model": "Navion",
+    "product_type": "Decorative Low-Profile LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Decorative Low-Profile",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-decorative-low-profile-current-lighting-eals-ealp",
+    "manufacturer": "Current Lighting",
+    "model": "EALS/EALP",
+    "product_type": "Decorative Low-Profile LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Decorative Low-Profile",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-tunnel-holophane-tunnelpassled2-large",
+    "manufacturer": "Holophane",
+    "model": "TunnelPassLED2 Large",
+    "product_type": "Tunnel LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Tunnel",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-tunnel-holophane-tunnelpassled-medium",
+    "manufacturer": "Holophane",
+    "model": "TunnelPassLED Medium",
+    "product_type": "Tunnel LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Tunnel",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-tunnel-signify-lumec-philips-tunnelview",
+    "manufacturer": "Signify/Lumec (Philips)",
+    "model": "TunnelView",
+    "product_type": "Tunnel LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Tunnel",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-lantern-style-cooper-lighting-utld",
+    "manufacturer": "Cooper Lighting",
+    "model": "UTLD",
+    "product_type": "Post-Top, Lantern Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Lantern Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-lantern-style-cooper-lighting-avenaire",
+    "manufacturer": "Cooper Lighting",
+    "model": "Avenaire",
+    "product_type": "Post-Top, Lantern Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Lantern Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-lantern-style-signify-lumec-philips-townview",
+    "manufacturer": "Signify/Lumec (Philips)",
+    "model": "TownView",
+    "product_type": "Post-Top, Lantern Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Lantern Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-lantern-style-current-lighting-salem",
+    "manufacturer": "Current Lighting",
+    "model": "Salem",
+    "product_type": "Post-Top, Lantern Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Lantern Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-teardrop-style-sternberg-libertyville",
+    "manufacturer": "Sternberg",
+    "model": "Libertyville",
+    "product_type": "Teardrop Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Teardrop Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-teardrop-style-holophane-esplanade-led2",
+    "manufacturer": "Holophane",
+    "model": "Esplanade LED2",
+    "product_type": "Teardrop Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Teardrop Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-teardrop-style-king-k804-coronet",
+    "manufacturer": "King",
+    "model": "K804 Coronet",
+    "product_type": "Teardrop Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Teardrop Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-teardrop-style-spring-city-columbia",
+    "manufacturer": "Spring City",
+    "model": "Columbia",
+    "product_type": "Teardrop Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Teardrop Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-teardrop-style-cooper-lighting-epic",
+    "manufacturer": "Cooper Lighting",
+    "model": "Epic",
+    "product_type": "Teardrop Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Teardrop Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-led-retrofit-kits-for-post-top-and-lantern-luminaires-king-washington",
+    "manufacturer": "King",
+    "model": "Washington",
+    "product_type": "LED Retrofit Kits for Post Top and Lantern Luminaires LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "LED Retrofit Kits for Post Top and Lantern Luminaires",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-led-retrofit-kits-for-post-top-and-lantern-luminaires-sternberg-g743-745",
+    "manufacturer": "Sternberg",
+    "model": "G743/745",
+    "product_type": "LED Retrofit Kits for Post Top and Lantern Luminaires LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "LED Retrofit Kits for Post Top and Lantern Luminaires",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-acorn-style-holophane-granville-led2",
+    "manufacturer": "Holophane",
+    "model": "Granville LED2",
+    "product_type": "Post-Top, Acorn Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Acorn Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-acorn-style-king-k118-washington",
+    "manufacturer": "King",
+    "model": "K118 Washington",
+    "product_type": "Post-Top, Acorn Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Acorn Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-acorn-style-king-k445-sol-lux",
+    "manufacturer": "King",
+    "model": "K445 Sol-Lux",
+    "product_type": "Post-Top, Acorn Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Acorn Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
+  },
+  {
+    "id": "oh-led-post-top-acorn-style-signify-lumec-philips-serenade",
+    "manufacturer": "Signify/Lumec (Philips)",
+    "model": "Serenade",
+    "product_type": "Post-Top, Acorn Style LED luminaire (family-level listing)",
+    "states": [
+      {
+        "state": "OH",
+        "list_name": "ODOT Approved Products List – Solid State Luminaires (LED)",
+        "listing_id": "Post-Top, Acorn Style",
+        "dot_list_url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "final_assembly_us": "stated",
+    "domestic_content_55": "stated",
+    "evidence_level": "dot-flagged",
+    "evidence": [
+      {
+        "summary": "ODOT Solid State Luminaires (LED) table, last modified 2026-12-11: BABA Final Assembly Y, BABA 55% Y",
+        "url": "https://www.transportation.ohio.gov/business/construction/materials-management/approved-products-materials/solid-state-luminaires-led"
+      }
+    ],
+    "notes": "ODOT prints the family only, with no order code, voltage or color temperature, and no legend for the two columns.",
+    "last_verified": "2026-12-15"
   }
 ]
