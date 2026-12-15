@@ -2,10 +2,6 @@
   "summary": "FHWA final rule 'Buy America Requirements for Manufactured Products' (FR Doc. 2024-31350, Jan 14, 2025; 23 CFR 635.410) ended FHWA's general waiver for manufactured products.",
   "key_dates": [
     {
-      "date": "Oct 1, 2025",
-      "requirement": "Federal-aid projects obligated on or after this date: manufactured products must be manufactured in the United States (state lists often call this final assembly)."
-    },
-    {
       "date": "Oct 1, 2026",
       "requirement": "Projects obligated on or after this date: manufactured in the US AND domestic components > 55% of total component cost (iron/steel components count toward the 55%)."
     }
@@ -35,8 +31,8 @@
     },
     {
       "topic": "Manufactured in the United States",
-      "cite": "23 CFR 635.410(c)(1)(vii)(A) and (B)",
-      "text": "(A): \"For projects obligated on or after October 1, 2025, the product was manufactured in the United States.\" (B) repeats that requirement for projects obligated on or after October 1, 2026. The rule text says \"manufactured in the United States\"; state lists often call this final assembly."
+      "cite": "23 CFR 635.410(c)(1)(vii)(B)",
+      "text": "Part of the same sentence: \"the product was manufactured in the United States\". The rule text says \"manufactured in the United States\"; state lists often call this final assembly."
     },
     {
       "topic": "What a manufactured product is",

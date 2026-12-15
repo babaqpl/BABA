@@ -5,10 +5,11 @@ state DOT approved product lists.
 
 **Website:** https://babaqpl.github.io/states/
 
-Manufactured products are checked against 23 CFR 635.410:
+Manufactured products are checked against 23 CFR 635.410(c)(1)(vii)(B), which applies to projects obligated on or
+after Oct 1, 2026:
 
-1. Final assembly in the United States (projects obligated on or after Oct 1, 2025)
-2. Domestic components over 55% of total component cost (projects obligated on or after Oct 1, 2026)
+1. Manufactured (final assembly) in the United States
+2. Domestic components over 55% of total component cost
 
 Conduit and fiber optic cable are not manufactured products. Their pages cite the sections that apply instead:
 23 CFR 635.410(b) for steel and 2 CFR part 184 for construction materials.
